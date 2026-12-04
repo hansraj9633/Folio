@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Every PDF deserves to feel like a book. A local-first digital bookshelf and tactile PDF reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
